@@ -1,0 +1,29 @@
+{
+  "checklist_id": "2026-12-22-morning",
+  "acknowledged_at": null,
+  "updated_at": "2026-12-21T14:12:16Z",
+  "app_version": "0.3",
+  "tasks": [
+    {
+      "id": "t1",
+      "done": false,
+      "status": "pending",
+      "completed_at": null,
+      "note": ""
+    },
+    {
+      "id": "t2",
+      "done": false,
+      "status": "pending",
+      "completed_at": null,
+      "note": ""
+    },
+    {
+      "id": "t3",
+      "done": false,
+      "status": "pending",
+      "completed_at": null,
+      "note": ""
+    }
+  ]
+}

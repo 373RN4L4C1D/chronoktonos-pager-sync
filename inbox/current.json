@@ -1,25 +1,25 @@
 {
-  "checklist_id": "2026-12-22-morning",
-  "title": "Tue 22 Dec · Segurança Social + TELUS",
-  "alert_message": "08:15 Marvila Segurança Social queue — move now.",
+  "checklist_id": "2026-12-22-morning-v2",
+  "title": "Tue 22 Dec · TELUS 09:00 + Segurança Social 10:00",
+  "alert_message": "09:00 WET TELUS Sofia interview — prep now, then 10:00 Marvila Segurança Social.",
   "urgent": false,
-  "alert_at": "2026-12-22T07:30:00Z",
-  "due_at": "2026-12-22T13:00:00Z",
+  "alert_at": "2026-12-22T08:15:00Z",
+  "due_at": "2026-12-22T11:30:00Z",
   "tasks": [
     {
       "id": "t1",
-      "title": "08:15 Queue at Loja de Cidadão Marvila",
-      "detail": "Bela Vista Metro (opens 08:30). Bring ID/passport, proof of Rua Francisco Mantero 26 4B 1800-204 Lisboa, Revolut IBAN LT91 3250 0795 5410 7954, NISS 12078916233, NIF 299804224, both CITs."
+      "title": "09:00–09:30 TELUS Sofia Google Meet interview",
+      "detail": "https://meet.google.com/kpi-wkhu-enm — Google gTech hiring managers (Geri not attending). Hold clawback/probation questions until written offer."
     },
     {
       "id": "t2",
-      "title": "Show Portuguese counter note at Segurança Social",
-      "detail": "Bom dia. Não falo português. NISS 12078916233, NIF 299804224: 1) Atualizar morada: Rua Francisco Mantero 26, 4B, 1800-204 Lisboa. 2) Adicionar email (andreas.radke108@gmail.com) e telemóvel (+351 929 219 151) para SSD. 3) Confirmar IBAN LT91 3250 0795 5410 7954 (Revolut). 4) Verificar pagamento do subsídio de doença (CITs 25/11–31/12)."
+      "title": "10:00 Walk-in at Loja de Cidadão Marvila",
+      "detail": "Bela Vista Metro (straight after TELUS). Bring ID/passport, proof of Rua Francisco Mantero 26 4B 1800-204 Lisboa, Revolut IBAN LT91 3250 0795 5410 7954, NISS 12078916233, NIF 299804224, both CITs."
     },
     {
       "id": "t3",
-      "title": "12:30–13:00 TELUS Sofia Google Meet interview",
-      "detail": "https://meet.google.com/kpi-wkhu-enm — Google gTech hiring managers (Geri not attending). Hold clawback/probation questions until written offer."
+      "title": "Show Portuguese counter note at Segurança Social",
+      "detail": "Bom dia. Não falo português. NISS 12078916233, NIF 299804224: 1) Atualizar morada: Rua Francisco Mantero 26, 4B, 1800-204 Lisboa. 2) Adicionar email (andreas.radke108@gmail.com) e telemóvel (+351 929 219 151) para SSD. 3) Confirmar IBAN LT91 3250 0795 5410 7954 (Revolut). 4) Verificar pagamento do subsídio de doença (CITs 25/11–31/12)."
     }
   ]
 }
